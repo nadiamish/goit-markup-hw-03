@@ -1,0 +1,109 @@
+
+
+.logo {
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.33;
+    letter-spacing: 0.03em;
+    color: #2E2F42;
+    text-transform: uppercase;
+    display: block;
+    }
+
+header .logo {
+    padding: 24px 0 24px 15px;
+}
+    
+.accent-logo {
+    color: #4D5AE5;
+}
+.accent-logo-part {
+    color: #F4F4FD;
+}
+.nav-features, .nav-team, .nav-portfolio {
+    font-weight: 500;
+    font-size: 16px;
+    color: #2E2F42;
+    /* line-height: 24px; */
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    display: block;
+    
+    /* padding-top: 24px;
+    padding-bottom: 24px; */
+}
+
+.nav-features:hover {
+    color: #404BBF;
+}
+.nav-features:focus {
+    color: #404BBF;
+}
+
+.nav-team:hover {
+    color: #404BBF;
+}
+.nav-team:focus {
+    color: #404BBF;
+}
+
+.nav-portfolio:hover {
+    color: #404BBF;
+}
+.nav-portfolio:focus {
+    color: #404BBF;
+}
+
+.contact-mail,.contact-phone {
+    font-style: normal; 
+    font-weight: 400;
+    font-size: 16px;
+    color: #434455;
+    /* line-height: 24px; */
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    gap: 40px;
+    flex-grow: 1;
+}
+
+.contact-mail:hover {
+    color: #404BBF;
+}
+.contact-mail:focus {
+    color: #404BBF;
+}
+
+.contact-phone:hover {
+    color: #404BBF;
+}
+.contact-phone:focus {
+    color: #404BBF;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 141px;
+    width: 100%;
+}
+
+.header-nav {
+    display: flex;
+    flex-grow: 1;
+    padding-left: 76px;
+}
+
+.header-nav-list {
+    display: flex;
+    gap: 40px;
+}
+
+.header-nav-item {
+    flex-grow: 1;
+}
+.contact-info-list{
+    display: flex;
+    gap: 40px;
+}

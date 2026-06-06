@@ -1,0 +1,47 @@
+.section-hero {
+    background-color: #2E2F42;
+    padding: 188px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* vertikálne */
+    align-items: center;
+    /* horizontálne */
+    text-align: center; 
+}
+
+.title-hero {
+    font-weight: 700;
+    font-size: 56px;
+    /* line-height: 60px; */
+    line-height: 1.07143;
+    letter-spacing: 0.02em;
+    text-align: center;
+    background-color: #2E2F42;
+    color: #ffffff;
+}
+
+.button {
+    background-color: #4D5AE5;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 16px;
+    /* line-height: 24px; */
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    padding: 16px 32px;
+    margin-top: 48px;
+    border: none;
+    /* odstráni okraj */
+    outline: none;
+    /* odstráni modrý outline */
+    border-radius: 4px;
+    /* veľké zaoblenie */
+}
+
+.button:hover,
+.button:focus {
+    background: #404BBF;
+    color: #ffffff;
+}

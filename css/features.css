@@ -1,0 +1,21 @@
+.section-features {
+    display: flex;
+    padding: 120px 141px;
+    flex-direction: column;
+    /* vertikálne */
+    align-items: center;
+    
+}
+
+.features-list {
+    display: flex;
+    gap: 24px;
+}
+
+.section-features h2 {
+    margin-bottom: 72px;
+}
+
+
+
+

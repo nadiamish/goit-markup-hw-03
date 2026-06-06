@@ -1,0 +1,21 @@
+.section-portfolio {
+    display: flex;
+    flex-direction: column;
+    /* vertikálne */
+    align-items: center;
+    padding: 120px 141px;
+}
+
+.portfolio-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.title-portfolio {
+    margin-bottom: 72px;
+}
+
+.portfolio-list-item {
+    margin-top: 32px;
+}

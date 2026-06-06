@@ -1,0 +1,25 @@
+.section-team {
+    display: flex;
+    padding: 120px 141px;
+    flex-direction: column;
+    /* vertikálne */
+    align-items: center;
+    }
+
+.team-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.title-team {
+    margin-bottom: 72px;
+}
+
+.team-list-member{
+    margin-top: 32px;
+}
+
+.section-team p {
+    margin-bottom: 32px;
+}
